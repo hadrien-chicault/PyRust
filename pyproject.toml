@@ -5,7 +5,7 @@ description = "A Rust-based implementation of PySpark for high-performance distr
 readme = "README.md"
 requires-python = ">=3.8"
 dependencies = [
-    "pyarrow>=15.0.0",
+    "pyarrow>=21.0.0",
 ]
 authors = [
     {name = "PyRust Contributors"}
